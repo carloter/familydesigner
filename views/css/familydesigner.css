@@ -1,0 +1,67 @@
+/* Fuentes del tema */
+@font-face {
+  font-family: 'FD Title';
+  src: url('/modules/familydesigner/assets/themes/fantasy01/fonts/title.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'FD Name';
+  src: url('/modules/familydesigner/assets/themes/fantasy01/fonts/name.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Que siempre sea visible */
+#familydesigner-root { display:block !important; }
+
+.fd-preview {
+  display: block;
+  margin-bottom: 12px;
+}
+
+#fd-canvas{
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  min-height: 320px;
+}
+
+.fd-controls{
+  display:block;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 14px;
+  background: #fff;
+  margin: 12px 0;
+}
+
+.fd-title{
+  margin: 0 0 12px 0;
+  font-size: 18px;
+}
+
+.fd-row{ margin-bottom: 10px; }
+
+.fd-label{ font-weight: 600; margin-bottom: 6px; }
+
+.fd-input, .fd-select{
+  width: 100%;
+  max-width: 420px;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.fd-help{ font-size: 12px; color:#666; margin-top: 6px; }
+.fd-note{ font-size: 12px; color:#666; margin-top: 10px; }
+
+.fd-kids-fields{ margin: 10px 0; }
+.fd-kid-row{ display:flex; gap:8px; margin-bottom:8px; }
+.fd-kid-row .fd-select{ max-width: 140px; }
